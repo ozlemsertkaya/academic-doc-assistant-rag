@@ -1,0 +1,31 @@
+[
+  {
+    "pdf": "sample_paper.pdf",
+    "question": "Which dataset is used for evaluation?",
+    "expected_page": 1,
+    "expected_keywords": ["SciQA-500", "500 questions"]
+  },
+  {
+    "pdf": "sample_paper.pdf",
+    "question": "What accuracy does AGR reach?",
+    "expected_page": 1,
+    "expected_keywords": ["81.4"]
+  },
+  {
+    "pdf": "sample_paper.pdf",
+    "question": "How does the reranker choose passages?",
+    "expected_page": 1,
+    "expected_keywords": ["cross-attention", "top five"]
+  },
+  {
+    "pdf": "sample_paper.pdf",
+    "question": "What are the limitations of the method?",
+    "expected_page": 2,
+    "expected_keywords": ["latency", "English"]
+  },
+  {
+    "pdf": "sample_paper.pdf",
+    "question": "What is the capital of France?",
+    "answerable": false
+  }
+]
