@@ -226,3 +226,4 @@ __marimo__/
 papers/
 evaluation/results.csv
 .claude/
+.DS_Store
